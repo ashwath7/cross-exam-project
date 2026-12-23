@@ -8,7 +8,7 @@ Built on **LangChain v1** (`create_agent` + middleware), **Celery**, **Redis**, 
 
 > Kaveri Distributors, its suppliers and every number in the demo data are fictional.
 
-> **Learning it step by step?** Start with [docs/STEP-BY-STEP-BUILD.md](docs/STEP-BY-STEP-BUILD.md): eight steps, from one agent in one file to the full system, using the exact demo papers in `demo-data/`. **This folder, on `main`, is always the complete, finished system** -- clone and build on it here. There is also a **branch-per-step** version of the same eight steps, for recording and following along one piece at a time: see [`build/map`](https://github.com/mayank953/crossexam-project/tree/build/map). Switch to a `build/*` branch only to study one step in isolation; `git switch main` always brings you back here.
+> **Learning it step by step?** Start with [docs/STEP-BY-STEP-BUILD.md](docs/STEP-BY-STEP-BUILD.md): eight steps, from one agent in one file to the full system, using the exact demo papers in `demo-data/`. **This folder, on `main`, is always the complete, finished system** -- clone and build on it here. There is also a **branch-per-step** version of the same eight steps, for recording and following along one piece at a time: see [`build/map`](https://github.com/ashwath7/cross-exam-project/tree/build/map). Switch to a `build/*` branch only to study one step in isolation; `git switch main` always brings you back here.
 
 ```mermaid
 graph LR
